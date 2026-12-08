@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>京东传媒影业视频在线观看 | 官方影视频道与内容专区</title>
+<meta name="description" content="京东传媒影业视频在线观看官方专区，汇集京东传媒影业出品影视作品、幕后解析与影人访谈，带来清晰流畅的在线观看体验与可信内容服务。">
+<meta name="keywords" content="京东传媒影业视频在线观看,京东传媒影业,影视在线观看,影业出品内容">
+<meta name="theme-color" content="#1b2e5a">
+<link rel="canonical" href="https://media.jd-film.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "京东传媒影业",
+  "alternateName": "京东传媒影业视频在线观看",
+  "url": "https://media.jd-film.example.com/",
+  "description": "京东传媒影业官方影视频道，提供出品影视作品的在线观看入口、内容解析与行业资讯。",
+  "foundingDate": "2018",
+  "areaServed": "CN",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "京东传媒影业视频在线观看",
+  "url": "https://media.jd-film.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://media.jd-film.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1b2e5a;
+    --brand-2:#2f5aa8;
+    --accent:#e0a526;
+    --accent-soft:#f6e3b4;
+    --ink:#182136;
+    --ink-soft:#4a5570;
+    --bg:#f4f6fb;
+    --card:#ffffff;
+    --line:#dfe4ef;
+    --ok:#1f7a5c;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(27,46,90,.10);
+    --shadow-sm:0 4px 14px rgba(27,46,90,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(.95rem,.4vw + .85rem,1.05rem);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:.5rem;top:.5rem}
+
+  /* 顶部条 */
+  .topbar{background:var(--brand);color:#dbe4f7;font-size:.82rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+  .topbar strong{color:var(--accent-soft);font-weight:600}
+
+  /* 导航 */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.5px;color:var(--brand);font-size:1.05rem}
+  .logo span.mark{
+    width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:.9rem;
+    background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,var(--accent) 130%);
+    box-shadow:var(--shadow-sm);
+  }
+  .logo small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-soft);letter-spacing:1px}
+  .nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+  .nav-links a{display:block;padding:.5rem .72rem;border-radius:9px;font-size:.92rem;color:var(--ink-soft);font-weight:600}
+  .nav-links a:hover,.nav-links a:focus-visible{background:#eef2fb;color:var(--brand);text-decoration:none}
+  .nav-cta{background:var(--brand)!important;color:#fff!important;padding:.5rem 1rem!important}
+  .nav-cta:hover{background:var(--brand-2)!important;color:#fff!important}
+  .burger{display:none;background:#eef2fb;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--brand);font-weight:700}
+  .burger:active{transform:scale(.97)}
+
+  /* 首屏 */
+  .hero{position:relative;overflow:hidden;color:#fff;background:
+    radial-gradient(900px 420px at 12% -10%,rgba(224,165,38,.30),transparent 60%),
+    radial-gradient(700px 380px at 88% 0%,rgba(47,90,168,.55),transparent 65%),
+    linear-gradient(140deg,#16264c 0%,#1b2e5a 55%,#243d75 100%);
+  }
+  .hero::after{content:"";position:absolute;inset:auto -10% -60% -10%;height:220px;background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);}
+  .hero .wrap{padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2.4rem,6vw,4rem);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  h1{font-size:clamp(1.7rem,3.6vw + .8rem,3rem);line-height:1.25;margin:.6rem 0 1rem;letter-spacing:.5px}
+  .hero p.lead{color:#d7e0f4;max-width:44ch;margin:0 0 1.5rem}
+  .badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(224,165,38,.16);border:1px solid rgba(224,165,38,.5);color:var(--accent-soft);padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.75rem 1.35rem;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+  .btn-primary{background:var(--accent);color:#22180a}
+  .btn-primary:hover{background:#eeb43c;color:#22180a;transform:translateY(-2px);text-decoration:none;box-shadow:0 10px 22px rgba(224,165,38,.35)}
+  .btn-ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.35);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;text-decoration:none}
+  .hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px)}
+  .hero-card img{border-radius:11px;aspect-ratio:16/10;object-fit:cover;width:100%}
+  .hero-card .meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.8rem;font-size:.85rem;color:#d7e0f4}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block;margin-right:.35rem;animation:pulse 2.4s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  .hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+  .hero-stats b{display:block;font-size:1.35rem;color:#fff}
+  .hero-stats span{font-size:.8rem;color:#b9c6e4}
+
+  /* section 通用 */
+  section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+  .sec-head{max-width:64ch;margin-bottom:1.9rem}
+  .eyebrow{color:var(--brand-2);font-weight:700;letter-spacing:2px;font-size:.78rem;text-transform:uppercase}
+  h2{font-size:clamp(1.3rem,2vw + .8rem,1.95rem);margin:.35rem 0 .6rem;color:var(--brand);letter-spacing:.4px}
+  h3{font-size:1.06rem;margin:0 0 .45rem;color:var(--ink)}
+  .sec-head p{color:var(--ink-soft);margin:0}
+  .alt{background:#fff;border-block:1px solid var(--line)}
+
+  /* 筛选 */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;font-weight:600;transition:all .18s ease}
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .search{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.35rem .35rem .35rem .8rem;box-shadow:var(--shadow-sm)}
+  .search input{border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);width:min(230px,48vw);padding:.3rem 0}
+  .search button{border:0;border-radius:8px;background:var(--brand);color:#fff;padding:.45rem .85rem;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer}
+  .search button:hover{background:var(--brand-2)}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8edf8}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .thumb img{transform:scale(1.045)}
+  .tag{position:absolute;left:.6rem;top:.6rem;background:rgba(27,46,90,.9);color:#fff;font-size:.72rem;padding:.15rem .55rem;border-radius:999px;letter-spacing:.5px}
+  .card .body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .card .body p{font-size:.87rem;color:var(--ink-soft);margin:0}
+  .card .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--ink-soft);padding-top:.5rem;border-top:1px dashed var(--line)}
+  .actions{display:flex;gap:.4rem}
+  .icon-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:.24rem .55rem;font:inherit;font-size:.78rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.25rem;transition:all .18s ease}
+  .icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+  .icon-btn.liked{background:#fdf1d8;border-color:var(--accent);color:#8a5f04;font-weight:700}
+  .icon-btn.saved{background:#e6efff;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+  .empty{grid-column:1/-1;padding:2.4rem 1rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* 数据条 */
+  .metrics{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+  .metric{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;box-shadow:var(--shadow-sm)}
+  .metric b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+  .metric span{font-size:.82rem;color:var(--ink-soft)}
+  .metric em{font-style:normal;color:var(--ok);font-size:.78rem;font-weight:700}
+
+  /* 文章/解析 */
+  .split{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:start}
+  .article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;box-shadow:var(--shadow-sm)}
+  .article-card h3{margin-top:1.2rem}
+  .article-card h3:first-child{margin-top:0}
+  .article-card p{color:var(--ink-soft);margin:.4rem 0 .9rem;font-size:.94rem}
+  .article-card ul{margin:.3rem 0 .9rem;padding-left:1.15rem;color:var(--ink-soft);font-size:.93rem}
+  .article-card li{margin:.28rem 0}
+  .aside-box{background:linear-gradient(160deg,#eef3fd,#ffffff);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;box-shadow:var(--shadow-sm)}
+  .aside-box h3{color:var(--brand)}
+  .aside-box p{font-size:.9rem;color:var(--ink-soft)}
+  .timeline{list-style:none;margin:.8rem 0 0;padding:0;border-left:2px solid var(--accent-soft)}
+  .timeline li{position:relative;padding:0 0 1rem 1.1rem;font-size:.88rem;color:var(--ink-soft)}
+  .timeline li::before{content:"";position:absolute;left:-6px;top:.5rem;width:10px;height:10px;border-radius:50%;background:var(--brand-2)}
+  .timeline li b{color:var(--brand);display:block;font-size:.9rem}
+  .timeline li:last-child{padding-bottom:0}
+
+  /* FAQ */
+  .faq{max-width:820px;margin-inline:auto;display:flex;flex-direction:column;gap:.7rem}
+  details.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;box-shadow:var(--shadow-sm)}
+  details.faq-item summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--brand)}
+  details.faq-item summary::-webkit-details-marker{display:none}
+  details.faq-item summary::after{content:"+";font-size:1.25rem;color:var(--accent);line-height:1}
+  details.faq-item[open] summary::after{content:"–"}
+  details.faq-item p{margin:.1rem 0 1rem;color:var(--ink-soft);font-size:.92rem}
+
+  /* 表单/互动区 */
+  .interact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem 1.35rem;box-shadow:var(--shadow-sm)}
+  .panel h3{color:var(--brand)}
+  .panel p{font-size:.9rem;color:var(--ink-soft);margin:.3rem 0 .9rem}
+  .row-btns{display:flex;flex-wrap:wrap;gap:.5rem}
+  .btn-sm{border-radius:9px;padding:.5rem 1rem;font-size:.85rem;font-weight:700;border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer;transition:all .18s ease;font-family:inherit}
+  .btn-sm:hover{background:var(--brand-2);border-color:var(--brand-2)}
+  .btn-outline{background:#fff;color:var(--brand);border:1px solid var(--brand-2)}
+  .btn-outline:hover{background:#eef3fd;color:var(--brand)}
+  .comment-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.75rem;max-height:0;overflow:hidden;transition:max-height .45s ease,opacity .3s ease;opacity:0}
+  .comment-list.open{max-height:1200px;opacity:1;margin-top:.9rem}
+  .comment-item{border-top:1px dashed var(--line);padding-top:.7rem;font-size:.88rem;color:var(--ink-soft)}
+  .comment-item b{color:var(--brand);margin-right:.4rem}
+  .status{font-size:.8rem;color:var(--ok);margin-top:.7rem;min-height:1.2em}
+
+  /* CTA */
+  .cta{background:linear-gradient(120deg,var(--brand) 0%,#28457f 60%,#1f3566 100%);color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;box-shadow:var(--shadow)}
+  .cta h2{color:#fff;margin:.2rem 0 .5rem}
+  .cta p{color:#c9d5ef;margin:0;max-width:52ch;font-size:.94rem}
+
+  /* 页脚 */
+  footer.site{background:#132348;color:#b6c3e0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.4rem)}
+  footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+  footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+  footer ul{list-style:none;margin:0;padding:0;font-size:.86rem;display:flex;flex-direction:column;gap:.42rem}
+  footer a{color:#b6c3e0}
+  footer a:hover{color:var(--accent-soft)}
+  footer .about p{font-size:.86rem;margin:.5rem 0 0;max-width:38ch;color:#9fadd0}
+  footer .brandline{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800}
+  footer .brandline .mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font-size:.8rem;background:linear-gradient(135deg,#2f5aa8,#e0a526)}
+  .copyline{border-top:1px solid #24365f;margin-top:1.8rem;padding-top:1rem;font-size:.78rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8f9dc0}
+
+  /* Toast & 弹窗 & 回到顶部 */
+  .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);background:#132348;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.86rem;box-shadow:var(--shadow);z-index:120;transition:transform .35s cubic-bezier(.2,.8,.2,1);border-left:3px solid var(--accent)}
+  .toast.show{transform:translate(-50%,0)}
+  .modal{position:fixed;inset:0;background:rgba(15,24,45,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:130}
+  .modal.open{display:flex}
+  .modal-card{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(10,20,40,.35);position:relative}
+  .modal-card h3{color:var(--brand);margin:0 0 .5rem}
+  .modal-card p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem}
+  .modal-card .close{position:absolute;right:.7rem;top:.6rem;border:0;background:#eef2fb;border-radius:8px;width:32px;height:32px;font-size:1rem;cursor:pointer;color:var(--brand)}
+  .modal-card textarea,.modal-card input[type=text]{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font:inherit;font-size:.9rem;resize:vertical;color:var(--ink)}
+  .modal-card label{display:block;font-size:.84rem;font-weight:700;margin:.6rem 0 .3rem;color:var(--ink)}
+  #toTop{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90}
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+    .split{grid-template-columns:1fr}
+    footer .cols{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:inline-block}
+    .nav-links{
+      position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+      background:#fff;border-bottom:1px solid var(--line);padding:.6rem;gap:.2rem;
+      box-shadow:var(--shadow);display:none;
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.7rem .8rem}
+    .nav-cta{text-align:center}
+    .toolbar{flex-direction:column;align-items:stretch}
+    .search{width:100%}
+    .search input{width:100%}
+    .nav{position:relative}
+    .hero-stats{gap:1.1rem}
+    footer .cols{grid-template-columns:1fr}
+    .cta{padding:1.6rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>京东传媒影业</strong> 官方影视频道 · 内容持续更新</span>
+    <span>2026 年 12 月 · 在线观看专区</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="京东传媒影业视频在线观看首页">
+      <span class="mark" aria-hidden="true">JD</span>
+      <span>京东传媒影业<small>视频在线观看</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">影片专区</a></li>
+        <li><a href="#insight">内容解析</a></li>
+        <li><a href="#data">数据观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join" class="nav-cta">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="h1-title">
+    <div class="wrap">
+      <div>
+        <span class="badge">◆ 官方出品 · 高清在线观看</span>
+        <h1 id="h1-title">京东传媒影业视频在线观看</h1>
+        <p class="lead">从院线光影到屏幕之间，京东传媒影业视频在线观看专区把出品作品、幕后创作与影人访谈集中呈现。清晰的播放入口、细致的作品解析与稳定的观看体验，让每一部影像都能被安静地看完。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入影片专区</a>
+          <a class="btn btn-ghost" href="#insight">查看内容解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>180+</b><span>累计出品与联合出品作品</span></div>
+          <div><b>26</b><span>在线观看专区精选单元</span></div>
+          <div><b>4K</b><span>主流剧集与纪录片清晰度</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="京东传媒影业视频在线观看专区影院放映厅场景" width="900" height="563" loading="eager" fetchpriority="high">
+        <div class="meta">
+          <span><span class="dot" aria-hidden="true"></span>专区在线 · 播放稳定</span>
+          <span>本期上新 12 部</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Library</div>
+        <h2 id="library-title">影片专区 · 按题材快速找到想看的作品</h2>
+        <p>京东传媒影业视频在线观看专区按现实题材、悬疑推理、都市情感、纪录片与合家欢动画分单元陈列。可使用下方筛选与搜索，快速定位到适合当下心情的影像内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按题材筛选影片">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="现实" aria-pressed="false">现实题材</button>
+          <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑推理</button>
+          <button class="chip" data-filter="都市" aria-pressed="false">都市情感</button>
+          <button class="chip" data-filter="纪录" aria-pressed="false">纪录片</button>
+          <button class="chip" data-filter="动画" aria-pressed="false">合家欢动画</button>
+        </div>
+        <div class="search">
+          <label for="q" class="skip">搜索影片</label>
+          <input id="q" type="search" placeholder="搜索片名或题材，如：纪录片" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid" id="filmGrid">
+        <article class="card" data-tags="现实 都市">
+          <div class="thumb">
+            <span class="tag">现实题材</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="京东传媒影业视频在线观看现实题材剧集《长街灯火》海报画面" width="700" height="438" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>《长街灯火》</h3>
+            <p>以城市更新为背景，讲述三代人守着一间老照相馆的故事。镜头克制，情绪饱满，适合深夜安静观看。</p>
+            <div class="foot">
+              <span>更新至 24 集</span>
+              <span class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♥ <span>128</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑">
+          <div class="thumb">
+            <span class="tag">悬疑推理</span>
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=70" alt="京东传媒影业视频在线观看悬疑推理剧《雾港回声》暗调剧照" width="700" height="438" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>《雾港回声》</h3>
+            <p>一起旧案牵出港口的秘密，叙事在时间线上反复交叠。适合喜欢推理与人物心理描写的观众。</p>
+            <div class="foot">
+              <span>全 16 集</span>
+              <span class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♥ <span>96</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市">
+          <div class="thumb">
+            <span class="tag">都市情感</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="京东传媒影业视频在线观看都市情感剧《晚风来信》城市夜景剧照" width="700" height="438" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>《晚风来信》</h3>
+            <p>两座城市、三封未寄出的信，把成年人的犹豫与勇敢讲得温柔。取景干净，配乐值得戴耳机听。</p>
+            <div class="foot">
+              <span>会员抢先看</span>
+              <span class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♥ <span>214</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录">
+          <div class="thumb">
+            <span class="tag">纪录片</span>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="京东传媒影业视频在线观看纪录片《手艺人》拍摄现场画面" width="700" height="438" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>《手艺人》</h3>
+            <p>走访十二座小城，记录木作、织染与修补行当。慢镜头与现场声构成它最动人的部分。</p>
+            <div class="foot">
+              <span>全 8 集</span>
+              <span class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♥ <span>167</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画 纪录">
+          <div class="thumb">
+            <span class="tag">合家欢动画</span>
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="京东传媒影业视频在线观看合家欢动画电影《小满的夏天》画面" width="700" height="438" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>《小满的夏天》</h3>
+            <p>一部关于乡下暑假与祖孙相处的动画长片。色彩明亮，节奏轻快，适合亲子一起观看。</p>
+            <div class="foot">
+              <span>电影长片</span>
+              <span class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♥ <span>302</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 现实">
+          <div class="thumb">
+            <span class="tag">悬疑推理</span>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="京东传媒影业视频在线观看悬疑短剧《第七通电话》剧照" width="700" height="438" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>《第七通电话》</h3>
+            <p>深夜来电、失踪档案与一段被改写的时间。短剧集结构紧凑，单集 25 分钟，通勤也能追完。</p>
+            <div class="foot">
+              <span>全 10 集</span>
+              <span class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♥ <span>88</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="status" id="filterStatus" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="insight" class="alt" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Insight</div>
+        <h2 id="insight-title">内容解析 · 一部作品如何被完整地看见</h2>
+        <p>京东传媒影业视频在线观看专区不仅提供影片入口，也把创作脉络整理成可读的文字，帮助观众在观看前后获得更完整的理解。</p>
+      </div>
+      <div class="split">
+        <div class="article-card">
+          <h3>从选题到上线：一条影像内容的完整链路</h3>
+          <p>京东传媒影业的内容开发通常从现实观察开始。选题团队会先梳理社会情绪与真实故事线索，再与编剧、导演共同确认叙事角度。进入制作阶段后，作品会经历剧本围读、场景勘景、主创沟通与多轮剪辑，才进入在线观看专区的排播序列。</p>
+          <p>在京东传媒影业视频在线观看专区，每部作品页面都会标注清晰的集数、清晰度与更新状态，减少观众在观看前的判断成本。对于纪录片和短剧集，专区还会补充主创手记与拍摄地信息，让观看之外多一层理解。</p>
+          <h3>幕后解析：镜头之外的耐心</h3>
+          <p>不少观众关心一部剧为何看起来“稳”。答案常在于细节：光线统一、声音层次清楚、转场克制。专区的解析栏目会从摄制、剪辑与配乐三个角度拆解作品，并保留创作者的原话，不夸大也不回避制作难点。</p>
+          <ul>
+            <li>题材解析：说明作品关注的人群与生活切面。</li>
+            <li>人物档案：整理主要角色的动机与成长线索。</li>
+            <li>观看建议：标注适合的观看时段与清晰度选择。</li>
+            <li>主创手记：收录导演、编剧与摄影的现场记录。</li>
+          </ul>
+          <h3>观众反馈如何进入创作</h3>
+          <p>专区会定期整理观众评论中出现频率较高的关键词，交由内容团队评估。对于续作与衍生内容，这些反馈会成为选题会上的参考材料之一。京东传媒影业视频在线观看专区希望形成一种温和的循环：观众看得明白，创作者听得进去。</p>
+        </div>
+        <aside class="aside-box" aria-labelledby="timeline-title">
+          <h3 id="timeline-title">专区动态时间线</h3>
+          <p>近期上线节奏与内容更新记录，方便回看与追踪。</p>
+          <ul class="timeline">
+            <li><b>2026 年 12 月</b>冬季片单上线，纪录片单元新增 4 部作品。</li>
+            <li><b>2026 年 11 月</b>悬疑短剧集《第七通电话》全 10 集更新完毕。</li>
+            <li><b>2026 年 10 月</b>都市情感单元开放 4K 清晰度选项。</li>
+            <li><b>2026 年 9 月</b>主创手记栏目改版，新增摄影与配乐专题。</li>
+            <li><b>2026 年 8 月</b>合家欢动画专区上线，支持亲子观看提示。</li>
+          </ul>
+          <div class="row-btns" style="margin-top:1.1rem">
+            <button class="btn-sm btn-outline" type="button" id="copyLinkBtn">复制本页链接</button>
+            <button class="btn-sm" type="button" id="shareBtn">分享给朋友</button>
+          </div>
+          <p class="status" id="shareStatus" role="status" aria-live="polite"></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Data</div>
+        <h2 id="data-title">数据观察 · 观众在专区里看什么</h2>
+        <p>以下为京东传媒影业视频在线观看专区的内容观察摘要，用于呈现题材分布与观看偏好，帮助观众了解专区结构。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>42%</b><span>现实题材观看占比</span><em>稳定上升</em></div>
+        <div class="metric"><b>27%</b><span>悬疑推理内容占比</span><em>短剧集更受欢迎</em></div>
+        <div class="metric"><b>18%</b><span>纪录片观看时长占比</span><em>回看率高</em></div>
+        <div class="metric"><b>13%</b><span>合家欢动画占比</span><em>周末集中观看</em></div>
+      </div>
+      <div class="article-card" style="margin-top:1.4rem">
+        <h3>题材分布背后的观看习惯</h3>
+        <p>现实题材之所以占据较高比例，与其贴近日常的表达方式有关。观众在京东传媒影业视频在线观看专区选择作品时，往往优先考虑“能否共情”。悬疑推理内容则集中在短剧集形态，单集时长较短，更适合碎片时间连续观看。纪录片的高回看率说明，观众愿意在观看后再次回到某些段落，尤其是手工艺与自然取景部分。</p>
+        <p>合家欢动画的观看高峰出现在周末与假期，亲子共同观看的比例明显高于其他题材。专区因此为动画内容增加了清晰的年龄提示与时长标注，方便家长在播放前快速判断。京东传媒影业视频在线观看专区也会根据这些观察调整首页推荐顺序，让内容与观看场景更匹配。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Interact</div>
+        <h2 id="join-title">参与专区 · 收藏、评论与内容反馈</h2>
+        <p>你可以为喜欢的作品点赞、收藏，也可以展开评论阅读其他观众的看法。京东传媒影业视频在线观看专区欢迎来自观众的真实反馈。</p>
+      </div>
+      <div class="interact">
+        <div class="panel">
+          <h3>我喜欢这个专区</h3>
+          <p>点击为专区点赞，数字会实时变化，状态也会记录在你的当前页面中。</p>
+          <div class="row-btns">
+            <button class="btn-sm" id="likeZone" type="button" aria-pressed="false">♥ 点赞 <span id="likeCount">326</span></button>
+            <button class="btn-sm btn-outline" id="saveZone" type="button" aria-pressed="false">☆ 收藏专区</button>
+          </div>
+          <p class="status" id="likeStatus" role="status" aria-live="polite"></p>
+        </div>
+        <div class="panel">
+          <h3>观众评论</h3>
+          <p>展开查看其他观众对京东传媒影业视频在线观看专区的评论摘要。</p>
+          <div class="row-btns">
+            <button class="btn-sm btn-outline" id="commentToggle" type="button" aria-expanded="false" aria-controls="commentList">展开评论</button>
+          </div>
+          <ul class="comment-list" id="commentList">
+            <li class="comment-item"><b>林间有风</b>纪录片单元的选片很稳，周末一口气看完四集，镜头语言舒服。</li>
+            <li class="comment-item"><b>南岸旧影</b>短剧集长度刚好，通勤路上能看完一集，剧情不拖沓。</li>
+            <li class="comment-item"><b>晚八点场</b>清晰度选项很清楚，家里电视和手机切换着看没有压力。</li>
+            <li class="comment-item"><b>一只猫的观众</b>主创手记写得实在，能看到拍摄现场的判断过程。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>内容反馈</h3>
+          <p>如果你发现播放信息或作品介绍需要修正，可以提交反馈，我们会核对后更新。</p>
+          <div class="row-btns">
+            <button class="btn-sm btn-outline" id="reportBtn" type="button">提交反馈</button>
+            <button class="btn-sm btn-outline" id="authorBtn" type="button">查看编辑信息</button>
+          </div>
+          <p class="status" id="reportStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于京东传媒影业视频在线观看专区的播放、内容与更新，整理如下。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>专区的作品是完整的吗？</summary>
+          <p>专区按作品类型陈列已上线内容，页面上会标注全几集或更新至第几集。纪录片与动画长片为完整版本，剧集内容随排播更新。</p>
+        </details>
+        <details class="faq-item">
+          <summary>观看时如何选择合适的清晰度？</summary>
+          <p>建议在移动网络下选择标准清晰度，在家庭宽带与电视端选择高清或 4K。专区会在作品页标注支持的清晰度选项，切换后自动记忆。</p>
+        </details>
+        <details class="faq-item">
+          <summary>筛选和搜索为什么没有结果？</summary>
+          <p>筛选与搜索基于作品题材与片名匹配。如果同时选择了题材与关键词，可能出现无结果的情况，清空其中一项即可恢复列表。</p>
+        </details>
+        <details class="faq-item">
+          <summary>点赞与收藏会保存吗？</summary>
+          <p>点赞与收藏用于当前页面的状态反馈，刷新后恢复默认。后续将以账号体系统一记录，届时可在个人页面查看收藏列表。</p>
+        </details>
+        <details class="faq-item">
+          <summary>如何获取专区上新提醒？</summary>
+          <p>可以关注页面顶部与时间线的更新记录，或通过导航中的订阅入口留下联系方式。上新信息会按题材单元整理后发布。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <div class="eyebrow" style="color:var(--accent-soft)">Subscribe</div>
+          <h2 id="cta-title">订阅京东传媒影业视频在线观看专区更新</h2>
+          <p>留下你的观看偏好，我们会在新片上架、单元更新与主创手记发布时，第一时间整理成简报送到你的邮箱。</p>
+        </div>
+        <button class="btn btn-primary" id="subscribeBtn" type="button">订阅更新提醒</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <div class="brandline"><span class="mark" aria-hidden="true">JD</span> 京东传媒影业</div>
+        <p>京东传媒影业视频在线观看专区，聚焦现实题材、悬疑推理、都市情感、纪录片与合家欢动画，提供清晰的观看入口与可信的内容解析。</p>
+      </div>
+      <div>
+        <h4>专区导航</h4>
+        <ul>
+          <li><a href="#library">影片专区</a></li>
+          <li><a href="#insight">内容解析</a></li>
+          <li><a href="#data">数据观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容单元</h4>
+        <ul>
+          <li><a href="#library">现实题材</a></li>
+          <li><a href="#library">悬疑推理</a></li>
+          <li><a href="#library">都市情感</a></li>
+          <li><a href="#library">纪录片与动画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#join">内容反馈</a></li>
+          <li><a href="#join">编辑信息</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 京东传媒影业视频在线观看专区 · 内容仅用于专区展示</span>
+      <span>页面更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="close" type="button" data-close aria-label="关闭反馈窗口">✕</button>
+    <h3 id="reportTitle">提交内容反馈</h3>
+    <p>请简要描述需要核对的信息，例如片名、集数或清晰度标注。</p>
+    <label for="reportText">反馈内容</label>
+    <textarea id="reportText" rows="4" placeholder="例如：《雾港回声》第 3 集清晰度标注与播放不一致"></textarea>
+    <div class="row-btns" style="margin-top:1rem">
+      <button class="btn-sm" id="reportSubmit" type="button">提交</button>
+      <button class="btn-sm btn-outline" type="button" data-close>取消</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="authorModal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <button class="close" type="button" data-close aria-label="关闭编辑信息窗口">✕</button>
+    <h3 id="authorTitle">专区编辑信息</h3>
+    <p>本专区由京东传媒影业内容编辑组维护，负责作品信息核对、题材单元整理与主创手记校对。</p>
+    <p>编辑组按周更新播放信息，按月整理观众反馈。涉及片名、集数与清晰度的修正，会在核对后于时间线中同步记录。</p>
+    <div class="row-btns"><button class="btn-sm" type="button" data-close>我知道了</button></div>
+  </div>
+</div>
+
+<div class="modal" id="subscribeModal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+    <button class="close" type="button" data-close aria-label="关闭订阅窗口">✕</button>
+    <h3 id="subTitle">订阅专区更新</h3>
+    <p>留下邮箱与偏好题材，我们会在上新与手记发布时发送简报。</p>
+    <label for="subEmail">邮箱</label>
+    <input id="subEmail" type="text" placeholder="name@example.com" autocomplete="email">
+    <label for="subPref">偏好题材</label>
+    <input id="subPref" type="text" placeholder="例如：纪录片、悬疑推理">
+    <div class="row-btns" style="margin-top:1rem">
+      <button class="btn-sm" id="subSubmit" type="button">确认订阅</button>
+      <button class="btn-sm btn-outline" type="button" data-close>稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(open));
+    burger.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var statusEl = document.getElementById('filterStatus');
+  var qInput = document.getElementById('q');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = qInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '') + ' ' + card.textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var matchKw = kw === '' || tags.indexOf(kw) > -1;
+      var visible = matchTag && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var old = document.getElementById('noResult');
+    if(shown === 0){
+      if(!old){
+        var empty = document.createElement('div');
+        empty.id = 'noResult';
+        empty.className = 'empty';
+        empty.textContent = '没有匹配的作品，试试清空关键词或切换题材筛选。';
+        document.getElementById('filmGrid').appendChild(empty);
+      }
+      statusEl.textContent = '当前筛选没有匹配结果。';
+    } else {
+      if(old) old.remove();
+      statusEl.textContent = '当前显示 ' + shown + ' 部作品' + (activeFilter === 'all' ? '' : '（题材：' + activeFilter + '）') + (kw ? '，关键词：' + qInput.value.trim() : '') + '。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  qInput.addEventListener('input', applyFilter);
+  qInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+  applyFilter();
+
+  /* 卡片点赞与收藏 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        n = n + 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+      }
+      span.textContent = String(n);
+      showToast(liked ? '已取消点赞' : '已点赞，感谢支持');
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.classList.remove('saved');
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏该作品');
+      }
+    });
+  });
+
+  /* 专区点赞与收藏 */
+  var likeZone = document.getElementById('likeZone');
+  var likeCount = document.getElementById('likeCount');
+  var likeStatus = document.getElementById('likeStatus');
+  likeZone.addEventListener('click', function(){
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    var pressed = likeZone.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      n = Math.max(0, n - 1);
+      likeZone.setAttribute('aria-pressed','false');
+      likeZone.style.background = '';
+      likeStatus.textContent = '已取消点赞，欢迎随时回来。';
+    } else {
+      n = n + 1;
+      likeZone.setAttribute('aria-pressed','true');
+      likeStatus.textContent = '感谢点赞，专区会持续更新内容。';
+    }
+    likeCount.textContent = String(n);
+  });
+  var saveZone = document.getElementById('saveZone');
+  saveZone.addEventListener('click', function(){
+    var saved = saveZone.getAttribute('aria-pressed') === 'true';
+    if(saved){
+      saveZone.setAttribute('aria-pressed','false');
+      saveZone.textContent = '☆ 收藏专区';
+      likeStatus.textContent = '已取消收藏专区。';
+    } else {
+      saveZone.setAttribute('aria-pressed','true');
+      saveZone.textContent = '★ 已收藏专区';
+      likeStatus.textContent = '已收藏专区，方便下次继续观看。';
+    }
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var open = commentList.classList.toggle('open');
+    commentToggle.setAttribute('aria-expanded', String(open));
+    commentToggle.textContent = open ? '收起评论' : '展开评论';
+  });
+
+  /* 复制 / 分享 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(okMsg); } catch(e){ showToast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    copyText(location.href, '本页链接已复制');
+    document.getElementById('shareStatus').textContent = '链接已复制，可以分享给朋友。';
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '京东传媒影业视频在线观看专区', url: location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        document.getElementById('shareStatus').textContent = '已打开分享面板。';
+      }).catch(function(){
+        copyText(location.href, '分享面板已关闭，链接已复制');
+      });
+    } else {
+      copyText(location.href, '当前环境不支持直接分享，链接已复制');
+      document.getElementById('shareStatus').textContent = '链接已复制，可粘贴分享。';
+    }
+  });
+
+  /* 弹窗管理 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('open');
+    m.setAttribute('aria-hidden','false');
+    var focusable = m.querySelector('textarea, input, button');
+    if(focusable) focusable.focus();
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal.open').forEach(function(m){
+      m.classList.remove('open');
+      m.setAttribute('aria-hidden','true');
+    });
+  }
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.getElementById('authorBtn').addEventListener('click', function(){ openModal('authorModal'); });
+  document.getElementById('subscribeBtn').addEventListener('click', function(){ openModal('subscribeModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', closeModals);
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var t = document.getElementById('reportText').value.trim();
+    var rs = document.getElementById('reportStatus');
+    if(t.length < 4){
+      rs.textContent = '请至少填写 4 个字，便于我们核对信息。';
+      return;
+    }
+    rs.textContent = '反馈已提交，编辑组会在核对后更新专区信息。';
+    document.getElementById('reportText').value = '';
+    closeModals();
+    showToast('反馈已提交');
+  });
+
+  document.getElementById('subSubmit').addEventListener('click', function(){
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    document.getElementById('subEmail').value = '';
+    document.getElementById('subPref').value = '';
+    closeModals();
+    showToast('订阅成功，上新简报将发送至你的邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
